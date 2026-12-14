@@ -51,15 +51,15 @@ function Home() {
               </div>
 
               <div className="social-links">
-                <a href="https://github.com/" target="_blank" rel="noreferrer">
+                <a href="#" target="_blank" rel="noreferrer">
                   <i className="bi bi-github"></i>
                 </a>
 
-                <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+                <a href="#" target="_blank" rel="noreferrer">
                   <i className="bi bi-linkedin"></i>
                 </a>
 
-                <a href="https://instagram.com/" target="_blank" rel="noreferrer">
+                <a href="https://www.instagram.com/sanjay.webdev?hvrq=ZnUzOWNhNjY5cW91" target="_blank" rel="noreferrer">
                   <i className="bi bi-instagram"></i>
                 </a>
               </div>
