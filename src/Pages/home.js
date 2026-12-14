@@ -1,28 +1,38 @@
+
 import React from "react";
 import { Link } from "react-router-dom";
 import profilephoto from "../Images/img1.jpeg";
+
 function Home() {
   return (
     <div className="portfolio-home">
-      {/* Hero Section */}
       <section className="hero-section" id="home">
         <div className="container">
           <div className="row align-items-center min-vh-100">
 
-            {/* Left Content */}
             <div className="col-lg-7 hero-content">
 
               <p className="welcome-text">
-                <i className="bi bi-hand-wave"></i> Hello, Welcome to my portfolio
+                <i className="bi bi-hand-wave"></i>
+                {" "}Hello, Welcome to my portfolio
               </p>
 
               <h1>
                 I'm <span>SANJAY SINGH</span>
               </h1>
 
-              <h2>
-                MERN Stack Developer
-              </h2>
+              {/* Mobile Photo */}
+              <div className="mobile-profile-image">
+                <div className="profile-image-box">
+                  <img
+                    src={profilephoto}
+                    alt="Sanjay Singh"
+                    className="profile-image"
+                  />
+                </div>
+              </div>
+
+              <h2>MERN Stack Developer</h2>
 
               <p className="hero-description">
                 I am a passionate web developer who loves creating
@@ -40,7 +50,6 @@ function Home() {
                 </Link>
               </div>
 
-              {/* Social Icons */}
               <div className="social-links">
                 <a href="https://github.com/" target="_blank" rel="noreferrer">
                   <i className="bi bi-github"></i>
@@ -57,23 +66,20 @@ function Home() {
 
             </div>
 
-            {/* Right Image */}
-            <div className="col-lg-5 text-center">
+            {/* Desktop Photo */}
+            <div className="col-lg-5 text-center desktop-profile-image">
               <div className="profile-image-box">
-
                 <img
                   src={profilephoto}
                   alt="Sanjay Singh"
                   className="profile-image"
                 />
-
               </div>
             </div>
 
           </div>
         </div>
       </section>
-
     </div>
   );
 }
